@@ -1,0 +1,1 @@
+Plan strategicznego utworzenia, frontu oporu zielonego na granicy rzeki Drwęca. 
